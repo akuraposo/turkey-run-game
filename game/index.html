@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Run — The Great Turkey Escape</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦃</text></svg>">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2b1d12;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #f7ede2;
+  }
+  h1 {
+    margin: 0 0 10px;
+    font-size: 26px;
+    letter-spacing: 2px;
+    color: #ffe9a8;
+  }
+  p.hint {
+    margin: 10px 0 0;
+    font-size: 15px;
+    color: #d8c9b8;
+  }
+  canvas {
+    background: #f4845f;
+    border: 4px solid #7a4a21;
+    border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+    max-width: 96vw;
+    max-height: 78vh;
+    width: auto;
+    height: auto;
+  }
+</style>
+</head>
+<body>
+<h1>🦃 GOBBLE RUN — THE GREAT TURKEY ESCAPE</h1>
+<canvas id="game" width="1280" height="720"></canvas>
+<p class="hint">SPACE / ↑ jump &nbsp;·&nbsp; ↓ slide &amp; hide in hay &nbsp;·&nbsp; SHIFT dash &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M sound — outrun the farmer to the Pardon Gate!</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
